@@ -1,0 +1,41 @@
+# Tasks - CookMate Implementation
+
+- [x] **Phase 1: Project Setup & Authentication**
+    - [x] Update dependencies and project configuration
+    - [x] Setup Design System (Colors, Typography, Themes)
+    - [x] Create folder structure
+    - [x] Implement Splash Screen
+    - [x] Implement Login Screen
+    - [x] Implement Register Screen
+- [x] **Phase 2: Core Navigation & Database**
+    - [x] Setup Room Database and DAOs
+    - [x] Setup Bottom Navigation with Fragments
+    - [x] Create Repository and ViewModels
+    - [x] Implement database-backed Authentication
+    - [x] Implement User Session Management
+- [x] **Phase 3: Recipe Management**
+    - [x] Implement Home / Discover screen
+    - [x] Implement Recipe Detail screen (Real data loading)
+    - [x] Implement Add/Edit Recipe form
+- [x] **Phase 4: Meal Planner & Shopping List**
+    - [x] Implement Meal Planner (Calendar)
+    - [x] Implement Smart Shopping List generation logic
+    - [x] Implement Favorites & Collections
+- [x] **Phase 8: Final Logic & Polish**
+    - [x] Implement Home category filtering
+    - [x] Add "Load Sample Data" button to empty state
+    - [x] Implement Date Picker in RecipeDetailActivity
+    - [x] Create MyRecipesActivity and activity_my_recipes.xml
+    - [x] Create SettingsActivity and activity_settings.xml (Dark Mode logic)
+    - [x] Link Profile menu to new activities
+- [x] **Phase 7: Profile Screen Overhaul**
+    - [x] Add strings for profile menu and stats
+    - [x] Create layout for profile header and stats
+    - [x] Implement vertical menu list in fragment_profile.xml
+    - [x] Update ProfileFragment.kt with new UI logic
+- [x] **Phase 6: UI/UX Beautification**
+    - [x] Handle Window Insets in MainActivity (Fix overlap)
+    - [x] Update App Theme and component styles (Terracotta navigation)
+    - [x] Redesign Home screen with Search and Category Chips
+    - [x] Redesign Recipe Cards for a modern look
+    - [x] Refine Recipe Detail screen typography and buttons
